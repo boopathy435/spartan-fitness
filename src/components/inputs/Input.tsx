@@ -61,7 +61,7 @@ const Input: React.FC<InputProps> = ({
   };
 
   const getInputStyle = () => {
-    const baseStyle = [styles.input];
+    const baseStyle: any[] = [styles.input];
     
     if (isFocused) {
       baseStyle.push(styles.inputFocused);

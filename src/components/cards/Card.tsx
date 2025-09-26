@@ -24,7 +24,7 @@ const Card: React.FC<CardProps> = ({
   padding = 'medium',
 }) => {
   const getCardStyle = () => {
-    const baseStyle = [styles.card];
+    const baseStyle: any[] = [styles.card];
     
     // Variant styles
     switch (variant) {

@@ -197,7 +197,6 @@ const ProfileScreen: React.FC = () => {
                 leftIcon="mail"
                 keyboardType="email-address"
                 autoCapitalize="none"
-                editable={false}
               />
               
               <View style={styles.editButtons}>
@@ -232,7 +231,7 @@ const ProfileScreen: React.FC = () => {
               <View style={styles.infoItem}>
                 <Text variant="label" color="textSecondary">Role</Text>
                 <Text variant="body" color="primary" weight="medium">
-                  {user?.role?.charAt(0).toUpperCase() + user?.role?.slice(1) || 'Not set'}
+                  {user?.role ? user.role.charAt(0).toUpperCase() + user.role.slice(1) : 'Not set'}
                 </Text>
               </View>
               

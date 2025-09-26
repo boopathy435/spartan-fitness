@@ -49,6 +49,7 @@ export const mockExercises: Exercise[] = [
     id: '3',
     name: 'Plank',
     sets: 3,
+    reps: 1,
     duration: 60,
     restTime: 30,
     notes: 'Hold steady position',

@@ -29,7 +29,7 @@ const Text: React.FC<TextProps> = ({
   style,
 }) => {
   const getTextStyle = () => {
-    const baseStyle = [styles.text];
+    const baseStyle: any[] = [styles.text];
     
     // Variant styles
     switch (variant) {

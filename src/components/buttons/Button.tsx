@@ -35,7 +35,7 @@ const Button: React.FC<ButtonProps> = ({
   icon,
 }) => {
   const getButtonStyle = () => {
-    const baseStyle = [styles.button];
+    const baseStyle: any[] = [styles.button];
     
     // Variant styles
     switch (variant) {
@@ -72,7 +72,7 @@ const Button: React.FC<ButtonProps> = ({
   };
 
   const getTextStyle = () => {
-    const baseTextStyle = [styles.buttonText];
+    const baseTextStyle: any[] = [styles.buttonText];
     
     // Variant text styles
     if (variant === 'outline') {

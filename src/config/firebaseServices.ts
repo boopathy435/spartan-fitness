@@ -34,6 +34,13 @@ import { FIREBASE_COLLECTIONS, STORAGE_PATHS } from '@/constants';
 export class AuthService {
   static async signIn(email: string, password: string): Promise<ApiResponse<AppUser>> {
     try {
+      if (!auth || !db) {
+        return {
+          success: false,
+          error: 'Firebase not initialized. Please check your configuration.',
+        };
+      }
+      
       const userCredential = await signInWithEmailAndPassword(auth, email, password);
       const user = userCredential.user;
       

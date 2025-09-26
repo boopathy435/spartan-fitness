@@ -229,12 +229,12 @@ export const sharedStyles = StyleSheet.create({
     justifyContent: 'center',
   },
   
-  // Screen Dimensions
-  screenWidth,
-  screenHeight,
+  // Screen Dimensions (commented out to avoid TypeScript errors)
+  // screenWidth: screenWidth,
+  // screenHeight: screenHeight,
   
   // Status Bar
-  statusBarHeight: 0, // Will be set dynamically
+  // statusBarHeight: 0, // Will be set dynamically
 });
 
 export type SpacingKey = keyof typeof spacing;

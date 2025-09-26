@@ -240,8 +240,8 @@ const SettingsScreen: React.FC = () => {
         </Card>
 
         {/* Danger Zone */}
-        <Card style={[styles.settingsCard, styles.dangerCard]}>
-          <Text variant="h3" style={[styles.sectionTitle, styles.dangerText]}>
+        <Card style={[styles.settingsCard, styles.dangerCard] as any}>
+          <Text variant="h3" style={[styles.sectionTitle, styles.dangerText] as any}>
             Danger Zone
           </Text>
           
@@ -258,7 +258,7 @@ const SettingsScreen: React.FC = () => {
             onPress={handleDeleteAccount}
             variant="outline"
             size="medium"
-            style={[styles.dangerButton, styles.deleteButton]}
+            style={[styles.dangerButton, styles.deleteButton] as any}
           />
         </Card>
       </ScrollView>

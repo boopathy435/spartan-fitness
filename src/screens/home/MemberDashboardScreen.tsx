@@ -27,8 +27,8 @@ const MemberDashboardScreen: React.FC = () => {
     streak: 0,
     caloriesBurned: 0,
   });
-  const [workoutPlans, setWorkoutPlans] = useState([]);
-  const [recentActivity, setRecentActivity] = useState([]);
+  const [workoutPlans, setWorkoutPlans] = useState<any[]>([]);
+  const [recentActivity, setRecentActivity] = useState<any[]>([]);
 
   useEffect(() => {
     loadData();
